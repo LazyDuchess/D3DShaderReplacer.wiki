@@ -1,23 +1,23 @@
 To configure the program you need to create a "D3DShaderReplacer.cfg" text file in the same directory as the executable of the game you're using it on.
 The default contents of this file look like this:
 
-`#If True the Ctrl and Shift buttons will debug shaders, End button will reload all replaced shaders.
-Debug = False
+`#If True the Ctrl and Shift buttons will debug shaders, End button will reload all replaced shaders.`
+`Debug = False`
 
-#If True, show message boxes asking for mode, debug, etc.
-Prompt = False
+`#If True, show message boxes asking for mode, debug, etc.`
+`Prompt = False`
 
-#If True, show the console window.
-CMD = False
+`#If True, show the console window.`
+`CMD = False`
 
-#Modes are Extract, Replace and Nothing.
-Mode = Replace
+`#Modes are Extract, Replace and Nothing.`
+`Mode = Replace`
 
-#Assembly or Bytecode. For Extract mode.
-Format = Assembly
+`#Assembly or Bytecode. For Extract mode.`
+`Format = Assembly`
 
-#If True, enable passing custom data to shaders. Might be necessary for some shaders.
-ExtraData = True`
+`#If True, enable passing custom data to shaders. Might be necessary for some shaders.`
+`ExtraData = True`
 
 This is fine if all you're doing is using shader mods and are not interested in debugging or making ones yourself.
 
