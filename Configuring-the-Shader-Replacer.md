@@ -27,5 +27,5 @@ This is fine if all you're doing is using shader mods and are not interested in 
 * The "Prompt" setting if set to true will prompt you to configure the program everytime you launch the game.
 * "CMD" will open a console if enabled, this is useful if you're using the debug features so you can see what's going on and what shader you're currently debugging.
 * Replace mode is the default, and will replace the shaders with modded ones from the "shader_replace" folder. Extract mode will extract the game's shaders as they're loaded into the "shader_extract" folder, so that you can modify them.
-* Format defines the format in which the Extract mode will extract shaders in.
+* Format defines the format in which the Extract mode will extract shaders in. Should probably be Assembly if you're planning on editing these.
 * ExtraData allows the usage of custom data such as textures in pixel shaders.
